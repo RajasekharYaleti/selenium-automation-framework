@@ -3,12 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="testngvalidations.Assesment1">
+      <class name="pomTests.LoginHRMtest">
         <methods>
-          <include name="setbrowser"/>
-          <include name="testComputerDesktopSelection"/>
+          <include name="checkLoginHRM"/>
         </methods>
-      </class> <!-- testngvalidations.Assesment1 -->
+      </class> <!-- pomTests.LoginHRMtest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
